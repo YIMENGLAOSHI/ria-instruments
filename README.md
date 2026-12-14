@@ -1,5 +1,10 @@
 # ria-instruments
 
+
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-12 · 52 次提交 · **审计工具族**
+> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+
 Research Integrity Assessment（RIA）的**复算脚本**。本仓存在的理由是一条我们自己立的规矩：
 
 > 计数是 kernel facts，不得手写（generate-don't-author）。
