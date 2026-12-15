@@ -15,6 +15,12 @@ jobs:
           python-version: '3.11'
       - name: instrument selftest
         run: python instruments/lib.py
+      # 判据复算件的锚点自测：带 assert，零网络、仅标准库。
+      # 此前只在 __main__ 里提供入口，CI 从未执行。
+      - name: claim-criteria selftests
+        run: |
+          python instruments/genetics_audit.py
+          python instruments/model_claims_audit.py
       - name: all instruments must at least import-compile
         run: |
           python -m compileall -q instruments
