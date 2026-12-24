@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-12 · 52 次提交 · **审计工具族**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/ria-instruments/commits/main) · **审计工具族**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 Research Integrity Assessment（RIA）的**复算脚本**。本仓存在的理由是一条我们自己立的规矩：
 
@@ -37,7 +37,7 @@ Research Integrity Assessment（RIA）的**复算脚本**。本仓存在的理�
 
 ## 锚点
 
-- 被审对象：`yimeng2026/TOE-SYLVA @ dfc8b037475d0487c2966b3afd03f0c473cb9f10`
+- 被审对象：`YIMENGLAOSHI/TOE-SYLVA @ dfc8b037475d0487c2966b3afd03f0c473cb9f10`
 - 可复现锚点：**manifest root** `d4a594af43daf66128764f2b37407be3e176a9882c8ae7046cf103b454210db9`
   （sha256 over sorted `path\0sha256(file)`；GitHub 同一 commit 的 tarball **字节随端点不同**，
   故不可用归档 digest 作锚）
@@ -84,7 +84,7 @@ python instruments/mathlib_provenance.py     # 需要本地 mathlib checkout
 
 | 项目 | 关系 |
 |---|---|
-| [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 复算脚本服务对象 |
-| [garden-meta-audit](https://github.com/yimeng2026/garden-meta-audit) | 复算脚本服务对象 |
+| [evidence-schema](https://github.com/YIMENGLAOSHI/evidence-schema) | 复算脚本服务对象 |
+| [garden-meta-audit](https://github.com/YIMENGLAOSHI/garden-meta-audit) | 复算脚本服务对象 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
